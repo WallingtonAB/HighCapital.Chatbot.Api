@@ -1,0 +1,236 @@
+[
+  {
+    "ContainingType": "HighCapital.Chatbot.Api.Controllers.BotController",
+    "Method": "GetBots",
+    "RelativePath": "api/Bot",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[HighCapital.Chatbot.Api.Models.Bot, HighCapital.Chatbot.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HighCapital.Chatbot.Api.Controllers.BotController",
+    "Method": "PostBot",
+    "RelativePath": "api/Bot",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "bot",
+        "Type": "HighCapital.Chatbot.Api.Models.Bot",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HighCapital.Chatbot.Api.Models.Bot",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HighCapital.Chatbot.Api.Controllers.BotController",
+    "Method": "GetBot",
+    "RelativePath": "api/Bot/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HighCapital.Chatbot.Api.Models.Bot",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HighCapital.Chatbot.Api.Controllers.BotController",
+    "Method": "PutBot",
+    "RelativePath": "api/Bot/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "bot",
+        "Type": "HighCapital.Chatbot.Api.Models.Bot",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HighCapital.Chatbot.Api.Controllers.BotController",
+    "Method": "DeleteBot",
+    "RelativePath": "api/Bot/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HighCapital.Chatbot.Api.Controllers.MensagemController",
+    "Method": "PostMensagem",
+    "RelativePath": "api/Mensagem",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mensagem",
+        "Type": "HighCapital.Chatbot.Api.Models.Mensagem",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HighCapital.Chatbot.Api.Models.Mensagem",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HighCapital.Chatbot.Api.Controllers.MensagemController",
+    "Method": "GetMensagem",
+    "RelativePath": "api/Mensagem/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HighCapital.Chatbot.Api.Models.Mensagem",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HighCapital.Chatbot.Api.Controllers.MensagemController",
+    "Method": "PutMensagem",
+    "RelativePath": "api/Mensagem/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "mensagem",
+        "Type": "HighCapital.Chatbot.Api.Models.Mensagem",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HighCapital.Chatbot.Api.Controllers.MensagemController",
+    "Method": "DeleteMensagem",
+    "RelativePath": "api/Mensagem/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HighCapital.Chatbot.Api.Controllers.MensagemController",
+    "Method": "GetMensagensPorBot",
+    "RelativePath": "api/Mensagem/bot/{botId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "botId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[HighCapital.Chatbot.Api.Models.Mensagem, HighCapital.Chatbot.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HighCapital.Chatbot.Api.Controllers.MensagemController",
+    "Method": "LimparMensagens",
+    "RelativePath": "api/Mensagem/limpar-tudo",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
